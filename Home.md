@@ -17,7 +17,7 @@ _**Notes**_
 When developing Jandroid, there was a choice between hard-coding all known logic bugs or using a more extensible approach. The second option was favoured, and the concept of _templates_ was introduced. A template is essentially a JSON file that specifies a pattern to look for with an APK. In general, a template corresponds to one (or part of one) logic bug. By testing a number of apps against multiple bug templates and linking the bugs together, we might be able to identify an exploit chain.
 
 ## Where can I get more info?
-Use the following links to get more info:
+Use the following links to get more info:  
 0. Start - This page. Mainly just for orienting yourself.
 1. [Installation and Execution](1. Installation and Execution)
 2. [Configuration](2. Configuration) - Options for configuring a run of Jandroid (parallelisation, etc).
