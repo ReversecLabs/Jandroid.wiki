@@ -18,7 +18,7 @@ When developing Jandroid, there was a choice between hard-coding all known logic
 
 ## Where can I get more info?
 Use the following links to get more info:  
-1. [Installation and Execution](https://github.com/FSecureLABS/Jandroid/wiki/1.-Installation-and-Execution)
+1. [Installation and Execution](1.-Installation-and-Execution)
 2. [Configuration](2. Configuration) - Options for configuring a run of Jandroid (parallelisation, etc).
 3. [Templates](3. Templates) - How to define templates.
 4. [Vis.js Graph](4. Navigating the Vis.js Graph for Android) - Using the vis.js graph for Android
