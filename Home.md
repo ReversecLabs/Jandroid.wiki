@@ -18,7 +18,6 @@ When developing Jandroid, there was a choice between hard-coding all known logic
 
 ## Where can I get more info?
 Use the following links to get more info:  
-0. Start - This page. Mainly just for orienting yourself.
 1. [Installation and Execution](1. Installation and Execution)
 2. [Configuration](2. Configuration) - Options for configuring a run of Jandroid (parallelisation, etc).
 3. [Templates](3. Templates) - How to define templates.
