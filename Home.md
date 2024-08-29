@@ -1,4 +1,8 @@
-# Welcome to the Jandroid Wiki
+---
+title: Home
+---
+
+ Welcome to the Jandroid Wiki
 
 ## What is Jandroid?
 Jandroid started out as "Joern for Android": a tool for creating queryable code property graphs. But where Joern targets C/C++ applications, Jandroid targets Android apps. The goal was a tool to automatically identify _logic bugs_. This was primarily for pwn2own-style challenges where the ultimate aim is to gain code execution with little or no user interaction.
